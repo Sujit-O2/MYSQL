@@ -1,0 +1,10 @@
+/*Query the list of CITY names ending with 
+vowels (a, e, i, o, u) from STATION. Your result cannot contain duplicates.*/
+
+select DISTINCT CITY FROM STATION
+WHERE SUBSTRING(CITY,LENGTH(CITY),1)="A" OR
+SUBSTRING(CITY,LENGTH(CITY),1)="E" OR
+SUBSTRING(CITY,LENGTH(CITY),1)="I" OR
+SUBSTRING(CITY,LENGTH(CITY),1)="O" OR
+SUBSTRING(CITY,LENGTH(CITY),1)="U"
+ORDER BY CITY;
